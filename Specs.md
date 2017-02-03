@@ -1,7 +1,8 @@
-Exit codes
+Exit/return codes
 ==========
 
-### For commands (`ttcopy` and `ttpaste`)
+Exit codes for commands (`ttcopy` and `ttpaste`)
+-------------------------------------------------
 
 | Description                        | Exit status   | Note                                                                                    |
 | -------------                      | ------------- | ------                                                                                  |
@@ -16,7 +17,8 @@ Exit codes
 | Necessary commands are not found   | 127           | we can use it.. maybe.. http://stackoverflow.com/questions/1763156/127-return-code-from |
 | Terminated by Ctl-C                | 130           | Try `$ cat` and type Ctrl-c.                                                            |
 
-### For function (like `__ttcp::opts`, `__ttcp::is_env_ok`)
+Return codes for functions (like `__ttcp::opts`, `__ttcp::is_env_ok`)
+---------------------------------------------------------------------
 
 | Description                              | Exit status   | Note                                                                                                     |
 | -------------                            | ------------- | ------                                                                                                   |
