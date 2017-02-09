@@ -1,7 +1,7 @@
 Exit codes
 ==================
 
-`ttcopy` and `ttpaste`
+`ttcopy` and `ttpaste` common exit codes
 -------------------------------------------------
 
 | Description                      | Exit status   | Note                                                                |
