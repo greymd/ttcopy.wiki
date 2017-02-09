@@ -1,7 +1,7 @@
-Exit/return codes
+Exit codes
 ==================
 
-Exit codes for commands (`ttcopy` and `ttpaste`)
+`ttcopy` and `ttpaste`
 -------------------------------------------------
 
 | Description                      | Exit status   | Note                                                                |
