@@ -10,6 +10,7 @@ Exit codes
 | Undefined or General errors      | 1             |                                                                     |
 | ID or password is undefined      | 3             |                                                                     |
 | Invalid option/argument          | 4             |                                                                     |
+| Nothing has been copied yet.     | 5             |                                                                     |
 | Failed to decode something.      | 7             | i.e, Invalid  ID or password                                        |
 | Failed to encode something.      | 8             | `openssl` got something wrong. i.e, `openssl`'s version is too old. |
 | Failed to upload the content.    | 16            | transfer.sh might be down.                                          |
